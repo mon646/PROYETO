@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantilla Base - EcoVoyage</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO BASE (Heredado por todas las páginas hijas) -->
+    <header class="header-base">
+        <a href="base.html" class="logo">
+            <span class="logo-icono">🌿</span> EcoVoyage
+        </a>
+        <nav class="nav-base">
+            <ul>
+                <li><a href="base.html" class="activo">Base</a></li>
+                <li><a href="inicio.html">Destinos</a></li>
+                <li><a href="impacto.html">Nuestro Impacto</a></li>
+                <li><a href="ecohoteles.html">Eco-Lodges</a></li>
+            </ul>
+        </nav>
+        <a href="inicio.html" class="btn-pildora btn-verde">Explorar Viajes</a>
+    </header>
+
+    <!-- CONTENIDO BASE -->
+    <main class="contenedor-base">
+        <section class="hero-editorial">
+            <h1>Pantalla Base<br>Estructura Maestra</h1>
+            <p>Este archivo (<strong>base.html</strong>) establece el diseño minimalista en tonos crema y verde bosque, la barra de navegación superior y el pie de página que heredan las tres páginas hijas.</p>
+        </section>
+
+        <div class="filtros-pildora">
+            <a href="inicio.html" class="btn-pildora btn-verde">Ver Página Hija 1: Destinos</a>
+            <a href="impacto.html" class="btn-pildora">Ver Página Hija 2: Impacto</a>
+            <a href="ecohoteles.html" class="btn-pildora">Ver Página Hija 3: Eco-Lodges</a>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA BASE -->
+    <footer class="footer-base">
+        <p>&copy; 2026 EcoVoyage — Turismo Responsable y Conservación.</p>
+    </footer>
+
+</body>
+</html>

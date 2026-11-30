@@ -1,0 +1,231 @@
+/* =========================================================
+   ARCHIVO: estilos.css
+   Diseño estilo EcoVoyage: Fondo crema cálido (#f8f7f2),
+   tipografía editorial serif para títulos y herencia de clases.
+   ========================================================= */
+
+:root {
+    --fondo-crema: #f8f7f2;
+    --verde-bosque: #3f5e36;
+    --verde-hover: #2e4627;
+    --texto-oscuro: #2c3e26;
+    --texto-suave: #5a6656;
+    --blanco: #ffffff;
+    --borde-suave: #e2e0d5;
+    --fuente-serif: 'Georgia', 'Times New Roman', serif;
+    --fuente-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--fuente-sans);
+    background-color: var(--fondo-crema);
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* =========================================================
+   ESTRUCTURA BASE (Heredada por todas las páginas)
+   ========================================================= */
+.header-base {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 6%;
+    background-color: var(--fondo-crema);
+    border-bottom: 1px solid var(--borde-suave);
+}
+
+.logo {
+    font-family: var(--fuente-serif);
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--texto-oscuro);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.logo-icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background-color: var(--verde-bosque);
+    color: var(--blanco);
+    border-radius: 50%;
+    font-size: 0.8rem;
+}
+
+.nav-base ul {
+    list-style: none;
+    display: flex;
+    gap: 1.8rem;
+}
+
+.nav-base a {
+    text-decoration: none;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-base a:hover,
+.nav-base a.activo {
+    color: var(--verde-bosque);
+    font-weight: bold;
+}
+
+/* Botón píldora base */
+.btn-pildora {
+    display: inline-block;
+    padding: 0.55rem 1.3rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--borde-suave);
+    background-color: var(--blanco);
+    color: var(--texto-oscuro);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-pildora:hover {
+    border-color: var(--verde-bosque);
+}
+
+/* Variante hija de .btn-pildora */
+.btn-verde {
+    background-color: var(--verde-bosque);
+    color: var(--blanco);
+    border-color: var(--verde-bosque);
+}
+
+.btn-verde:hover {
+    background-color: var(--verde-hover);
+}
+
+/* Contenedor principal heredado */
+.contenedor-base {
+    flex: 1;
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+/* Cabecera editorial centrada (Hero) */
+.hero-editorial {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 2.5rem auto;
+}
+
+.hero-editorial h1 {
+    font-family: var(--fuente-serif);
+    font-size: 2.7rem;
+    line-height: 1.15;
+    color: var(--texto-oscuro);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.hero-editorial p {
+    color: var(--texto-suave);
+    font-size: 0.98rem;
+}
+
+/* Barra de filtros tipo píldora */
+.filtros-pildora {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Cuadrícula de tarjetas visuales */
+.grid-destinos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Clase Base: .tarjeta-destino */
+.tarjeta-destino {
+    background-color: var(--blanco);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(44, 62, 38, 0.06);
+    transition: transform 0.25s ease;
+}
+
+.tarjeta-destino:hover {
+    transform: translateY(-4px);
+}
+
+/* Clases hijas de .tarjeta-destino (variantes visuales y de categoría) */
+.tarjeta-destacada {
+    border: 2px solid var(--verde-bosque);
+}
+
+.tarjeta-historia {
+    padding: 1.8rem;
+    border-left: 5px solid var(--verde-bosque);
+}
+
+.tarjeta-imagen {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-cuerpo {
+    padding: 1.3rem;
+}
+
+.etiqueta-region {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--verde-bosque);
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+}
+
+.tarjeta-cuerpo h3 {
+    font-family: var(--fuente-serif);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--texto-oscuro);
+}
+
+.tarjeta-cuerpo p {
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+    margin-bottom: 1rem;
+}
+
+/* Pie de página base */
+.footer-base {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--borde-suave);
+    color: var(--texto-suave);
+    font-size: 0.85rem;
+    margin-top: auto;
+}
